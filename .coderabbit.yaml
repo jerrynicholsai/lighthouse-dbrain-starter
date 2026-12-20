@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Docs repository: no automatic CodeRabbit review (PR loop rules, rule 5, Dec 20, 2026).
+# A review can still be asked on a pull request with "@coderabbitai review".
+reviews:
+  auto_review:
+    enabled: false
